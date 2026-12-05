@@ -1,0 +1,67 @@
+{
+  "ACC-100": {
+    "name": "Acme Holdings",
+    "region": "west",
+    "tier": "gold"
+  },
+  "ACC-101": {
+    "name": "Book Nook Ltd",
+    "region": "east",
+    "tier": "silver"
+  },
+  "ACC-102": {
+    "name": "Travel Co",
+    "region": "north",
+    "tier": "gold"
+  },
+  "ACC-103": {
+    "name": "Gadget Hub",
+    "region": "west",
+    "tier": "platinum"
+  },
+  "ACC-104": {
+    "name": "Green Grocer",
+    "region": "south",
+    "tier": "silver"
+  },
+  "ACC-105": {
+    "name": "Cafe 42",
+    "region": "east",
+    "tier": "bronze"
+  },
+  "ACC-106": {
+    "name": "Office Mart",
+    "region": "north",
+    "tier": "silver"
+  },
+  "ACC-107": {
+    "name": "Gym Pro",
+    "region": "south",
+    "tier": "bronze"
+  },
+  "ACC-108": {
+    "name": "Paint Place",
+    "region": "west",
+    "tier": "bronze"
+  },
+  "ACC-109": {
+    "name": "Music Box",
+    "region": "east",
+    "tier": "bronze"
+  },
+  "ACC-110": {
+    "name": "Pet Shop",
+    "region": "south",
+    "tier": "silver"
+  },
+  "ACC-111": {
+    "name": "Book Nook Online",
+    "region": "east",
+    "tier": "gold"
+  },
+  "ACC-112": {
+    "name": "No Id Shop",
+    "region": "west",
+    "tier": "bronze"
+  }
+}

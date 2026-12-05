@@ -1,0 +1,16 @@
+{"event_id":"evt-001","order_id":"ORD-100","symbol":"AAPL","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:30:00Z","quantity":100,"price":170.00}
+{"event_id":"evt-002","order_id":"ORD-100","symbol":"AAPL","side":"BUY","event_type":"acknowledged","event_ts":"2024-04-01T09:30:01Z"}
+{"event_id":"evt-003","order_id":"ORD-100","symbol":"AAPL","side":"BUY","event_type":"partial_fill","event_ts":"2024-04-01T09:30:05Z","quantity":40,"price":170.10}
+{"event_id":"evt-004","order_id":"ORD-100","symbol":"AAPL","side":"BUY","event_type":"filled","event_ts":"2024-04-01T09:30:10Z","quantity":60,"price":170.20}
+{"event_id":"evt-005","order_id":"ORD-101","symbol":"MSFT","side":"SELL","event_type":"submitted","event_ts":"2024-04-01T09:31:00Z","quantity":50,"price":410.00}
+{"event_id":"evt-006","order_id":"ORD-101","symbol":"MSFT","side":"SELL","event_type":"acknowledged","event_ts":"2024-04-01T09:31:01Z"}
+{"event_id":"evt-007","order_id":"ORD-101","symbol":"MSFT","side":"SELL","event_type":"cancelled","event_ts":"2024-04-01T09:31:30Z"}
+{"event_id":"evt-008","order_id":"ORD-102","symbol":"NVDA","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:32:00Z","quantity":10,"price":900.00}
+{"event_id":"evt-009","order_id":"ORD-102","symbol":"NVDA","side":"BUY","event_type":"acknowledged","event_ts":"2024-04-01T09:32:02Z"}
+{"event_id":"evt-010","order_id":"ORD-102","symbol":"NVDA","side":"BUY","event_type":"amended","event_ts":"2024-04-01T09:32:10Z","quantity":20,"price":895.00}
+{"event_id":"evt-011","order_id":"ORD-102","symbol":"NVDA","side":"BUY","event_type":"partial_fill","event_ts":"2024-04-01T09:33:00Z","quantity":5,"price":894.50}
+{"event_id":"evt-012","order_id":"ORD-103","symbol":"TSLA","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:35:00Z","quantity":30,"price":180.00}
+{"event_id":"evt-013","order_id":"ORD-103","symbol":"TSLA","side":"BUY","event_type":"rejected","event_ts":"2024-04-01T09:35:01Z","reason":"risk_limit"}
+{"event_id":"evt-014","order_id":"ORD-104","symbol":"AMZN","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:36:00Z","quantity":15,"price":175.00}
+{"event_id":"evt-015","order_id":"ORD-104","symbol":"AMZN","side":"BUY","event_type":"acknowledged","event_ts":"2024-04-01T09:36:02Z"}
+{"event_id":"evt-016","order_id":"ORD-104","symbol":"AMZN","side":"BUY","event_type":"filled","event_ts":"2024-04-01T09:36:10Z","quantity":15,"price":175.25}

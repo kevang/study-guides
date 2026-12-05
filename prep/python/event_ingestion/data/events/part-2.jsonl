@@ -1,0 +1,16 @@
+{"event_id":"evt-017","order_id":"ORD-104","symbol":"AMZN","side":"BUY","event_type":"cancelled","event_ts":"2024-04-01T09:36:20Z"}
+{"event_id":"evt-018","order_id":"ORD-105","symbol":"META","side":"buy","event_type":"submitted","event_ts":"2024-04-01T09:37:00Z","quantity":12,"price":500.00}
+{"event_id":"evt-019","order_id":"ORD-105","symbol":"META","side":"BUY","event_type":"acknowledged","event_ts":"2024-04-01T09:37:01Z"}
+{"event_id":"evt-020","order_id":"ORD-105","symbol":"META","side":"BUY","event_type":"partial_fill","event_ts":"2024-04-01T09:37:05Z","quantity":4,"price":499.50}
+{"event_id":"evt-021","order_id":"ORD-106","symbol":"GOOG","side":"SELL","event_type":"submitted","event_ts":"2024-04-01T09:38:00Z","quantity":8,"price":140.00}
+{"event_id":"evt-021","order_id":"ORD-106","symbol":"GOOG","side":"SELL","event_type":"submitted","event_ts":"2024-04-01T09:38:00Z","quantity":8,"price":140.00}
+{"event_id":"evt-022","order_id":"ORD-106","symbol":"GOOG","side":"SELL","event_type":"acknowledged","event_ts":"2024-04-01T09:38:01Z"}
+{"event_id":"evt-023","order_id":"ORD-106","symbol":"GOOG","side":"SELL","event_type":"filled","event_ts":"2024-04-01T09:38:10Z","quantity":8,"price":140.10}
+{"event_id":"evt-024","order_id":"ORD-107","symbol":"AAPL","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:39:00Z","quantity":25,"price":171.00}
+{"event_id":"evt-025","order_id":"ORD-107","symbol":"AAPL","side":"BUY","event_type":"acknowledged","event_ts":"2024-04-01T09:39:01Z"}
+{"event_id":"evt-026","order_id":"ORD-107","symbol":"AAPL","side":"BUY","event_type":"filled","event_ts":"2024-04-01T09:38:59Z","quantity":25,"price":170.90}
+not json at all
+{"event_id":"evt-027","order_id":"ORD-108","symbol":"MSFT","side":"BUY","event_type":"submitted","event_ts":"not-a-timestamp","quantity":10,"price":410.00}
+{"event_id":"evt-028","order_id":"ORD-109","symbol":"NFLX","side":"HOLD","event_type":"submitted","event_ts":"2024-04-01T09:40:00Z","quantity":5,"price":600.00}
+{"event_id":"evt-029","order_id":"ORD-110","symbol":"IBM","side":"BUY","event_type":"unknown_event","event_ts":"2024-04-01T09:41:00Z","quantity":5,"price":190.00}
+{"event_id":"evt-030","order_id":"","symbol":"ORCL","side":"BUY","event_type":"submitted","event_ts":"2024-04-01T09:42:00Z","quantity":5,"price":120.00}

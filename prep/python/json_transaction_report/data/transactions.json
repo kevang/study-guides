@@ -1,0 +1,531 @@
+[
+  {
+    "transaction_id": "txn_00005",
+    "account_id": "acct_104",
+    "amount": "648.5",
+    "currency": "USD",
+    "timestamp": "2024-03-08T06:23:00+00:00",
+    "merchant": "Target",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00004",
+    "account_id": "acct_103",
+    "amount": "574.24",
+    "currency": "JPY",
+    "timestamp": "2024-03-11T00:46:00+00:00",
+    "merchant": "Starbucks",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00028",
+    "account_id": "acct_108",
+    "amount": "698.58",
+    "currency": "JPY",
+    "timestamp": "2024-03-10T15:20:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00034",
+    "account_id": "acct_103",
+    "amount": "79.99",
+    "currency": "JPY",
+    "timestamp": "2024-03-17T02:59:00+00:00",
+    "merchant": "Target",
+    "status": "pending"
+  },
+  {
+    "account_id": "acct_102",
+    "amount": "38.25",
+    "currency": "GBP",
+    "timestamp": "2024-03-02T19:34:00+00:00",
+    "merchant": "Uber",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00017",
+    "account_id": "acct_103",
+    "amount": "597.27",
+    "currency": "GBP",
+    "timestamp": "2024-03-27T14:31:00+00:00",
+    "merchant": "Target",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00024",
+    "account_id": "acct_105",
+    "amount": "611.2",
+    "currency": "USD",
+    "timestamp": "2024-03-28T06:12:00+00:00",
+    "merchant": "Uber",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00055",
+    "account_id": "acct_100",
+    "amount": "78.38",
+    "currency": "XXX",
+    "timestamp": "2024-03-13T14:12:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00029",
+    "account_id": "acct_106",
+    "amount": "796.14",
+    "currency": "GBP",
+    "timestamp": "2024-03-20T22:31:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00020",
+    "account_id": "acct_101",
+    "amount": "310.89",
+    "currency": "JPY",
+    "timestamp": "2024-03-25T01:56:00+00:00",
+    "merchant": "Netflix",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00014",
+    "account_id": "acct_103",
+    "amount": "549.27",
+    "currency": "USD",
+    "timestamp": "2024-03-11T10:10:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00021",
+    "account_id": "acct_100",
+    "amount": "545.83",
+    "currency": "USD",
+    "timestamp": "2024-03-25T10:30:00+00:00",
+    "merchant": "Netflix",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00051",
+    "account_id": "",
+    "amount": "130.41",
+    "currency": "GBP",
+    "timestamp": "2024-03-25T01:44:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00019",
+    "account_id": "acct_100",
+    "amount": "689.58",
+    "currency": "EUR",
+    "timestamp": "2024-03-08T06:44:00+00:00",
+    "merchant": "Target",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00006",
+    "account_id": "acct_104",
+    "amount": "128.61",
+    "currency": "GBP",
+    "timestamp": "2024-03-05T15:38:00+00:00",
+    "merchant": "Amazon",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00039",
+    "account_id": "acct_110",
+    "amount": "799.43",
+    "currency": "USD",
+    "timestamp": "2024-03-05T05:52:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00035",
+    "account_id": "acct_107",
+    "amount": "691.75",
+    "currency": "USD",
+    "timestamp": "2024-03-05T11:29:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00009",
+    "account_id": "acct_104",
+    "amount": "664.38",
+    "currency": "GBP",
+    "timestamp": "2024-03-27T06:37:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00038",
+    "account_id": "acct_103",
+    "amount": "700.22",
+    "currency": "USD",
+    "timestamp": "2024-03-21T04:01:00+00:00",
+    "merchant": "Amazon",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00032",
+    "account_id": "acct_105",
+    "amount": "61.33",
+    "currency": "EUR",
+    "timestamp": "2024-03-13T16:10:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00037",
+    "account_id": "acct_108",
+    "amount": "361.65",
+    "currency": "JPY",
+    "timestamp": "2024-03-09T08:25:00+00:00",
+    "merchant": "Netflix",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00042",
+    "account_id": "acct_106",
+    "amount": "558.79",
+    "currency": "JPY",
+    "timestamp": "2024-03-08T01:04:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00001",
+    "account_id": "acct_110",
+    "amount": "93.51",
+    "currency": "GBP",
+    "timestamp": "2024-03-12T03:29:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00053",
+    "account_id": "acct_101",
+    "amount": "-50.00",
+    "currency": "EUR",
+    "timestamp": "2024-03-13T09:28:00+00:00",
+    "merchant": "Netflix",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00008",
+    "account_id": "acct_111",
+    "amount": "370.24",
+    "currency": "USD",
+    "timestamp": "2024-03-18T05:27:00+00:00",
+    "merchant": "Amazon",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00026",
+    "account_id": "acct_103",
+    "amount": "703.02",
+    "currency": "USD",
+    "timestamp": "2024-03-04T21:33:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00049",
+    "account_id": "acct_100",
+    "amount": "369.34",
+    "currency": "USD",
+    "timestamp": "2024-03-04T08:01:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00057",
+    "account_id": "acct_111",
+    "amount": "345.01",
+    "currency": "USD",
+    "timestamp": "2024-03-06T02:11:00+00:00",
+    "merchant": "",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00033",
+    "account_id": "acct_108",
+    "amount": "110.19",
+    "currency": "JPY",
+    "timestamp": "2024-03-12T01:25:00+00:00",
+    "merchant": "Starbucks",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00030",
+    "account_id": "acct_103",
+    "amount": "183.63",
+    "currency": "GBP",
+    "timestamp": "2024-03-01T22:58:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00041",
+    "account_id": "acct_106",
+    "amount": "6.71",
+    "currency": "JPY",
+    "timestamp": "2024-03-13T01:40:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00013",
+    "account_id": "acct_111",
+    "amount": "199.62",
+    "currency": "JPY",
+    "timestamp": "2024-03-18T06:27:00+00:00",
+    "merchant": "Netflix",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00015",
+    "account_id": "acct_106",
+    "amount": "217.85",
+    "currency": "EUR",
+    "timestamp": "2024-03-26T19:30:00+00:00",
+    "merchant": "Uber",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00031",
+    "account_id": "acct_103",
+    "amount": "10.72",
+    "currency": "USD",
+    "timestamp": "2024-03-11T10:03:00+00:00",
+    "merchant": "Amazon",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00003",
+    "account_id": "acct_100",
+    "amount": "79.49",
+    "currency": "EUR",
+    "timestamp": "2024-03-23T23:58:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00025",
+    "account_id": "acct_100",
+    "amount": "93.93",
+    "currency": "GBP",
+    "timestamp": "2024-03-14T23:53:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00056",
+    "account_id": "acct_105",
+    "amount": "618.04",
+    "currency": "GBP",
+    "timestamp": "03/05/2024 not-a-time",
+    "merchant": "Starbucks",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00047",
+    "account_id": "acct_109",
+    "amount": "420.61",
+    "currency": "GBP",
+    "timestamp": "2024-03-10T07:06:00+00:00",
+    "merchant": "Uber",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00018",
+    "account_id": "acct_106",
+    "amount": "292.79",
+    "currency": "EUR",
+    "timestamp": "2024-03-24T04:32:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00054",
+    "account_id": "acct_103",
+    "amount": "0.00",
+    "currency": "EUR",
+    "timestamp": "2024-03-13T00:20:00+00:00",
+    "merchant": "Starbucks",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00045",
+    "account_id": "acct_101",
+    "amount": "478.05",
+    "currency": "EUR",
+    "timestamp": "2024-03-19T09:01:00+00:00",
+    "merchant": "Amazon",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00022",
+    "account_id": "acct_101",
+    "amount": "238.33",
+    "currency": "EUR",
+    "timestamp": "2024-03-21T15:35:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00046",
+    "account_id": "acct_103",
+    "amount": "465.24",
+    "currency": "USD",
+    "timestamp": "2024-03-04T17:32:00+00:00",
+    "merchant": "Target",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00002",
+    "account_id": "acct_111",
+    "amount": "86.48",
+    "currency": "USD",
+    "timestamp": "2024-03-27T20:58:00+00:00",
+    "merchant": "Target",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00052",
+    "account_id": "acct_104",
+    "amount": "not_a_number",
+    "currency": "USD",
+    "timestamp": "2024-03-07T02:40:00+00:00",
+    "merchant": "Netflix",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00012",
+    "account_id": "acct_103",
+    "amount": "537.79",
+    "currency": "USD",
+    "timestamp": "2024-03-28T17:20:00+00:00",
+    "merchant": "Shell",
+    "status": "failed"
+  },
+  {
+    "transaction_id": "txn_00011",
+    "account_id": "acct_106",
+    "amount": "225.99",
+    "currency": "GBP",
+    "timestamp": "2024-03-08T09:39:00+00:00",
+    "merchant": "Uber",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00058",
+    "account_id": "acct_108",
+    "amount": "33.64",
+    "currency": "GBP",
+    "merchant": "Shell",
+    "status": "pending"
+  },
+  {
+    "transaction_id": "txn_00010",
+    "account_id": "acct_100",
+    "amount": "530.7",
+    "currency": "GBP",
+    "timestamp": "2024-03-04T15:09:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00048",
+    "account_id": "acct_104",
+    "amount": "319.65",
+    "currency": "GBP",
+    "timestamp": "2024-03-21T19:24:00+00:00",
+    "merchant": "Uber",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00040",
+    "account_id": "acct_106",
+    "amount": "391.08",
+    "currency": "EUR",
+    "timestamp": "2024-03-19T06:02:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00027",
+    "account_id": "acct_108",
+    "amount": "613.84",
+    "currency": "EUR",
+    "timestamp": "2024-03-22T15:08:00+00:00",
+    "merchant": "Shell",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00036",
+    "account_id": "acct_111",
+    "amount": "274.75",
+    "currency": "USD",
+    "timestamp": "2024-03-12T07:35:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00050",
+    "account_id": "acct_104",
+    "amount": "110.3",
+    "currency": "GBP",
+    "timestamp": "2024-03-04T03:08:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00023",
+    "account_id": "acct_108",
+    "amount": "610.76",
+    "currency": "USD",
+    "timestamp": "2024-03-14T13:58:00+00:00",
+    "merchant": "Delta Airlines",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00007",
+    "account_id": "acct_101",
+    "amount": "290.39",
+    "currency": "GBP",
+    "timestamp": "2024-03-28T11:25:00+00:00",
+    "merchant": "Netflix",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00043",
+    "account_id": "acct_103",
+    "amount": "775.12",
+    "currency": "USD",
+    "timestamp": "2024-03-15T06:32:00+00:00",
+    "merchant": "Whole Foods",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00016",
+    "account_id": "acct_110",
+    "amount": "401.89",
+    "currency": "JPY",
+    "timestamp": "2024-03-07T12:03:00+00:00",
+    "merchant": "Netflix",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "txn_00044",
+    "account_id": "acct_109",
+    "amount": "384.05",
+    "currency": "EUR",
+    "timestamp": "2024-03-03T14:07:00+00:00",
+    "merchant": "Amazon",
+    "status": "settled"
+  }
+]
