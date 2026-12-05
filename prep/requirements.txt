@@ -1,0 +1,9 @@
+# Pure Python and SQLite exercises use the standard library only.
+
+# S3
+boto3>=1.34
+moto>=5.0
+
+# Spark
+pyspark>=3.5
+pyarrow>=14.0
